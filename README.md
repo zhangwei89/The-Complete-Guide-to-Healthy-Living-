@@ -34,7 +34,7 @@ nav_order: 1
 
 完整带侧边栏导航的在线版本部署在 GitHub Pages：
 
-> https://yourname.github.io/jiankang-quanshu/
+> [https://zhangwei89.github.io/The-Complete-Guide-to-Healthy-Living-/](https://zhangwei89.github.io/The-Complete-Guide-to-Healthy-Living-/)
 
 打开后左侧为导航栏，可按目录跳转。
 
