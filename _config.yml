@@ -1,0 +1,83 @@
+title: 健康生活全书
+title_zh: 健康生活全书
+description: 一本让普通中国家庭读完就能照着做的健康工具书——覆盖饮食、运动、睡眠、心理、慢病预防与家庭健康管理。
+author: Codex Editorial Team
+lang: zh-CN
+timezone: Asia/Shanghai
+
+remote_theme: pmarsceill/just-the-docs@v0.4.1
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  syntax_highlighter: rouge
+  input: GFM
+
+permalink: /:path/
+
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 2
+  tokenizer_separator: /[\s/]+/
+
+color_scheme: light
+
+back_to_top: true
+back_to_top_text: "返回顶部"
+
+footer_content: '本书为健康科普读物，不构成医学诊断、治疗或处方。具体请遵医嘱。<br/>© 2026 Codex Editorial Team · <a href="/LICENSE/">CC BY-NC-SA 4.0</a>'
+
+ga_tracking:
+gh_edit_link: false
+
+aux_links:
+  "GitHub 仓库": "https://github.com/yourname/jiankang-quanshu"
+
+collections:
+  chapters:
+    output: true
+    permalink: /:path/
+  appendices:
+    output: true
+    permalink: /:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: chapters
+    values:
+      layout: default
+      nav_order: 2
+      search: true
+  - scope:
+      path: ""
+      type: appendices
+    values:
+      layout: default
+      nav_order: 200
+      search: true
+
+exclude:
+  - 大纲
+  - 细纲
+  - 设定
+  - 追踪
+  - 目录.md
+  - README.md
+  - LICENSE
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .sass-cache
+  - .jekyll-cache
+  - .jekyll-metadata
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-include-cache
