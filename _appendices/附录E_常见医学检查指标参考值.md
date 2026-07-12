@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 E 常见医学检查指标参考值
-nav_order: 104
----
 
 # 附录 E 常见医学检查指标参考值
 

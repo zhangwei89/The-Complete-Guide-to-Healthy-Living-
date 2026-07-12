@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 D 不同年龄运动建议参考
-nav_order: 103
----
 
 # 附录 D 不同年龄运动建议参考
 

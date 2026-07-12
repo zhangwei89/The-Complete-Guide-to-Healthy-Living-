@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 B 常见食物营养成分速查表
-nav_order: 101
----
 
 # 附录 B 常见食物营养成分速查表
 

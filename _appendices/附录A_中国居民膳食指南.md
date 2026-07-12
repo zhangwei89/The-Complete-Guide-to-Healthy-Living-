@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 A 中国居民膳食指南
-nav_order: 100
----
 
 # 附录 A 中国居民膳食指南（核心建议）
 

@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 F 成人疫苗接种建议
-nav_order: 105
----
 
 # 附录 F 成人疫苗接种建议
 

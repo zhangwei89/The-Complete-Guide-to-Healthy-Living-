@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 H 健康生活自测问卷
-nav_order: 107
----
 
 # 附录 H 健康生活自测问卷
 

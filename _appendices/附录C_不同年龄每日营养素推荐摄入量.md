@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 C 不同年龄每日营养素推荐摄入量
-nav_order: 102
----
 
 # 附录 C 不同年龄每日营养素推荐摄入量
 

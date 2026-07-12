@@ -1,8 +1,3 @@
----
-layout: default
-title: 附录 G 家庭急救知识速查
-nav_order: 106
----
 
 # 附录 G 家庭急救知识速查
 
